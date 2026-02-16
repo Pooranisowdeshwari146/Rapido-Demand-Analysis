@@ -24,5 +24,5 @@ The dataset represents Rapido Bike, Auto, and Cab services with features such as
 - Seasonal variations significantly impact demand
 - Registered users strongly influence total rides
 
-## 📌 Conclusion
+## Conclusion
 The analysis provides data-driven insights to improve demand forecasting, pricing strategies, and operational efficiency.
